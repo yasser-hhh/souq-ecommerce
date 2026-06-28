@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-sand text-ink font-body;
+  }
+  ::selection {
+    @apply bg-gold/30;
+  }
+}
+
+@layer components {
+  .container-souq {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-ink text-sand px-6 py-3 text-sm font-semibold tracking-wide hover:bg-ink-light transition-colors disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 border border-ink text-ink px-6 py-3 text-sm font-semibold tracking-wide hover:bg-ink hover:text-sand transition-colors;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 bg-gold text-ink px-6 py-3 text-sm font-bold tracking-wide hover:bg-gold-dark transition-colors disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .input-souq {
+    @apply w-full border border-line bg-white px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-gold/60;
+  }
+  .label-souq {
+    @apply block text-xs font-semibold uppercase tracking-widest text-ink-light/70 mb-1.5;
+  }
+  .stamp {
+    @apply inline-flex items-center gap-1.5 border border-current px-2.5 py-1 text-[11px] font-bold uppercase tracking-widest rotate-[-2deg];
+  }
+  .ticket-divider {
+    @apply h-[2px] bg-perforation;
+  }
+}
